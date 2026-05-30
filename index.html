@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaAI — Intelligence Redefined</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── CURSOR ── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><polygon points="14,2 26,8 26,20 14,26 2,20 2,8" stroke="url(#lg1)" stroke-width="1.5" fill="none"/><circle cx="14" cy="14" r="4" fill="url(#lg2)"/><defs><linearGradient id="lg1" x1="2" y1="2" x2="26" y2="26" gradientUnits="userSpaceOnUse"><stop stop-color="#00f5c4"/><stop offset="1" stop-color="#7b5ea7"/></linearGradient><linearGradient id="lg2" x1="10" y1="10" x2="18" y2="18" gradientUnits="userSpaceOnUse"><stop stop-color="#00f5c4"/><stop offset="1" stop-color="#7b5ea7"/></linearGradient></defs></svg>
+        </span>
+        NexaAI
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#contact" class="btn-ghost">Contact</a>
+        <a href="#pricing" class="btn-primary">Get Started</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── MOBILE MENU ── -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#features" class="mobile-link">Features</a></li>
+      <li><a href="#testimonials" class="mobile-link">Reviews</a></li>
+      <li><a href="#pricing" class="mobile-link">Pricing</a></li>
+      <li><a href="#faq" class="mobile-link">FAQ</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ══════════════════════════════
+       HERO
+  ══════════════════════════════ -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Now in Public Beta · Join 12,000+ teams
+      </div>
+      <h1 class="hero-title reveal reveal-delay-1">
+        Intelligence<br/>
+        <span class="gradient-text">Redefined</span><br/>
+        for Teams
+      </h1>
+      <p class="hero-sub reveal reveal-delay-2">
+        NexaAI transforms how modern teams think, collaborate, and ship. 
+        Harness the power of next-generation AI built for the way you work.
+      </p>
+      <div class="hero-actions reveal reveal-delay-3">
+        <a href="#pricing" class="btn-primary btn-large">
+          Start Free Trial
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#features" class="btn-ghost btn-large">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7.5" stroke="currentColor" stroke-width="1.2"/><path d="M7 6.5l4 2.5-4 2.5V6.5z" fill="currentColor"/></svg>
+          Watch Demo
+        </a>
+      </div>
+      <div class="hero-stats reveal reveal-delay-4">
+        <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Accuracy Rate</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">10×</span><span class="stat-label">Faster Output</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">$2M+</span><span class="stat-label">Saved by Teams</span></div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── LOGO TICKER ── -->
+  <section class="ticker-section">
+    <p class="ticker-label">Trusted by teams at</p>
+    <div class="ticker-wrap">
+      <div class="ticker-track">
+        <span>Vercel</span><span>Stripe</span><span>Linear</span><span>Notion</span><span>Figma</span><span>Loom</span><span>Retool</span><span>Supabase</span>
+        <span>Vercel</span><span>Stripe</span><span>Linear</span><span>Notion</span><span>Figma</span><span>Loom</span><span>Retool</span><span>Supabase</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       FEATURES
+  ══════════════════════════════ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag scroll-reveal">Core Capabilities</div>
+        <h2 class="section-title scroll-reveal">Built for the<br/><span class="gradient-text">next era</span> of work</h2>
+        <p class="section-sub scroll-reveal">Every feature engineered to give your team an unfair advantage — from ideation to deployment.</p>
+      </div>
+
+      <div class="features-grid">
+
+        <div class="feature-card feature-card-large scroll-reveal">
+          <div class="feature-card-inner">
+            <div class="feature-icon-wrap">
+              <div class="feature-icon">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4C8.477 4 4 8.477 4 14s4.477 10 10 10 10-4.477 10-10S19.523 4 14 4z" stroke="url(#fi1)" stroke-width="1.4"/><path d="M14 9v5l3 3" stroke="url(#fi1)" stroke-width="1.4" stroke-linecap="round"/><defs><linearGradient id="fi1" x1="4" y1="4" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#00f5c4"/><stop offset="1" stop-color="#7b5ea7"/></linearGradient></defs></svg>
+              </div>
+            </div>
+            <h3>Real-Time Intelligence</h3>
+            <p>Processes data streams at millisecond latency. Your AI copilot works as fast as you think — no lag, no waiting, pure flow state.</p>
+            <div class="feature-tag">Live Data</div>
+          </div>
+          <div class="feature-card-glow"></div>
+        </div>
+
+        <div class="feature-card scroll-reveal scroll-reveal-delay-1">
+          <div class="feature-card-inner">
+            <div class="feature-icon-wrap">
+              <div class="feature-icon">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="4" width="8" height="8" rx="2" stroke="url(#fi2)" stroke-width="1.4"/><rect x="16" y="4" width="8" height="8" rx="2" stroke="url(#fi2)" stroke-width="1.4"/><rect x="4" y="16" width="8" height="8" rx="2" stroke="url(#fi2)" stroke-width="1.4"/><rect x="16" y="16" width="8" height="8" rx="2" stroke="url(#fi2)" stroke-width="1.4"/><defs><linearGradient id="fi2" x1="4" y1="4" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#00f5c4"/><stop offset="1" stop-color="#7b5ea7"/></linearGradient></defs></svg>
+              </div>
+            </div>
+            <h3>Modular Pipelines</h3>
+            <p>Chain tasks visually. Build complex AI workflows without code using our drag-and-drop pipeline studio.</p>
+          </div>
+          <div class="feature-card-glow"></div>
+        </div>
+
+        <div class="feature-card scroll-reveal scroll-reveal-delay-2">
+          <div class="feature-card-inner">
+            <div class="feature-icon-wrap">
+              <div class="feature-icon">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M4 14h6l3-8 4 16 3-8h4" stroke="url(#fi3)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="fi3" x1="4" y1="4" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#00f5c4"/><stop offset="1" stop-color="#7b5ea7"/></linearGradient></defs></svg>
+              </div>
+            </div>
+            <h3>Deep Analytics</h3>
+            <p>Understand your AI's performance with granular metrics, heatmaps, and ROI dashboards built in.</p>
+          </div>
+          <div class="feature-card-glow"></div>
+        </div>
+
+        <div class="feature-card scroll-reveal scroll-reveal-delay-1">
+          <div class="feature-card-inner">
+            <div class="feature-icon-wrap">
+              <div class="feature-icon">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M6 14c0-4.418 3.582-8 8-8s8 3.582 8 8" stroke="url(#fi4)" stroke-width="1.4" stroke-linecap="round"/><path d="M14 24V14" stroke="url(#fi4)" stroke-width="1.4" stroke-linecap="round"/><circle cx="14" cy="14" r="2" fill="url(#fi4)"/><defs><linearGradient id="fi4" x1="4" y1="4" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#00f5c4"/><stop offset="1" stop-color="#7b5ea7"/></linearGradient></defs></svg>
+              </div>
+            </div>
+            <h3>Universal Integrations</h3>
+            <p>Connect to 200+ tools: Slack, Notion, Jira, GitHub, Salesforce, and every API your team relies on.</p>
+          </div>
+          <div class="feature-card-glow"></div>
+        </div>
+
+        <div class="feature-card feature-card-large scroll-reveal scroll-reveal-delay-2">
+          <div class="feature-card-inner">
+            <div class="feature-icon-wrap">
+              <div class="feature-icon">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M4 20l6-6 4 4 6-8 4 4" stroke="url(#fi5)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="fi5" x1="4" y1="4" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#00f5c4"/><stop offset="1" stop-color="#7b5ea7"/></linearGradient></defs></svg>
+              </div>
+            </div>
+            <h3>Adaptive Learning Engine</h3>
+            <p>NexaAI learns your team's language, preferences, and patterns — getting smarter with every interaction. Personalized AI that feels handcrafted for your workflow.</p>
+            <div class="feature-tag">AI-Powered</div>
+          </div>
+          <div class="feature-card-glow"></div>
+        </div>
+
+        <div class="feature-card scroll-reveal">
+          <div class="feature-card-inner">
+            <div class="feature-icon-wrap">
+              <div class="feature-icon">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="5" y="8" width="18" height="14" rx="2" stroke="url(#fi6)" stroke-width="1.4"/><path d="M10 8V6a4 4 0 018 0v2" stroke="url(#fi6)" stroke-width="1.4" stroke-linecap="round"/><circle cx="14" cy="15" r="2" fill="url(#fi6)"/><defs><linearGradient id="fi6" x1="4" y1="4" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#00f5c4"/><stop offset="1" stop-color="#7b5ea7"/></linearGradient></defs></svg>
+              </div>
+            </div>
+            <h3>SOC2 Security</h3>
+            <p>Enterprise-grade encryption at rest and in transit. Your data never trains our models.</p>
+          </div>
+          <div class="feature-card-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       TESTIMONIALS
+  ══════════════════════════════ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag scroll-reveal">Testimonials</div>
+        <h2 class="section-title scroll-reveal">Loved by teams<br/>that <span class="gradient-text">ship fast</span></h2>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card scroll-reveal">
+          <div class="quote-icon">"</div>
+          <p class="testimonial-text">NexaAI cut our content production time by 70%. It's like having a senior strategist, writer, and editor — all in one tool that never sleeps.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #00f5c4, #7b5ea7)">JL</div>
+            <div>
+              <div class="author-name">Jamie Liu</div>
+              <div class="author-role">Head of Marketing · Vercel</div>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="testimonial-card scroll-reveal scroll-reveal-delay-1">
+          <div class="quote-icon">"</div>
+          <p class="testimonial-text">We shipped our entire Q3 product roadmap two weeks early. The pipeline builder is witchcraft — genuinely game-changing for our eng team.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #7b5ea7, #00c9ff)">MR</div>
+            <div>
+              <div class="author-name">Marcus Reed</div>
+              <div class="author-role">CTO · Linear</div>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="testimonial-card scroll-reveal scroll-reveal-delay-2">
+          <div class="quote-icon">"</div>
+          <p class="testimonial-text">The analytics alone are worth the subscription. I can finally prove the ROI of our AI investments to the board. Invaluable for any data-driven team.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #00c9ff, #00f5c4)">SP</div>
+            <div>
+              <div class="author-name">Sofia Park</div>
+              <div class="author-role">VP Product · Notion</div>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="testimonial-card scroll-reveal scroll-reveal-delay-1">
+          <div class="quote-icon">"</div>
+          <p class="testimonial-text">Onboarded 40 people in a day. The UX is so intuitive that even our most tech-averse team members were productive within hours. Remarkable.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #f5a623, #e85d04)">AK</div>
+            <div>
+              <div class="author-name">Alex Kim</div>
+              <div class="author-role">People Ops · Figma</div>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="testimonial-card testimonial-featured scroll-reveal scroll-reveal-delay-2">
+          <div class="quote-icon">"</div>
+          <p class="testimonial-text">Every founder building a company in 2025 needs NexaAI on day one. It's the unfair advantage we didn't know we needed until we couldn't live without it.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #00f5c4, #0077ff)">TC</div>
+            <div>
+              <div class="author-name">Tara Chen</div>
+              <div class="author-role">Founder · Raised $14M Series A</div>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       PRICING
+  ══════════════════════════════ -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag scroll-reveal">Pricing</div>
+        <h2 class="section-title scroll-reveal">Simple pricing,<br/><span class="gradient-text">serious results</span></h2>
+        <p class="section-sub scroll-reveal">All plans include a 14-day free trial. No credit card required.</p>
+      </div>
+
+      <div class="pricing-toggle scroll-reveal">
+        <button class="toggle-btn active" id="monthlyBtn">Monthly</button>
+        <button class="toggle-btn" id="annualBtn">Annual <span class="save-badge">Save 30%</span></button>
+      </div>
+
+      <div class="pricing-grid">
+
+        <div class="pricing-card scroll-reveal">
+          <div class="pricing-plan">Starter</div>
+          <div class="pricing-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount" data-monthly="29" data-annual="20">29</span>
+            <span class="price-period">/mo</span>
+          </div>
+          <p class="pricing-desc">Perfect for solopreneurs and small teams getting started with AI.</p>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> 50,000 AI tokens / mo</li>
+            <li><span class="check">✓</span> 3 pipeline workflows</li>
+            <li><span class="check">✓</span> Basic analytics</li>
+            <li><span class="check">✓</span> 10 integrations</li>
+            <li><span class="check">✓</span> Email support</li>
+            <li class="muted"><span>✗</span> Custom models</li>
+            <li class="muted"><span>✗</span> Team collaboration</li>
+          </ul>
+          <a href="#contact" class="btn-ghost btn-full">Start Free Trial</a>
+        </div>
+
+        <div class="pricing-card pricing-popular scroll-reveal scroll-reveal-delay-1">
+          <div class="popular-badge">Most Popular</div>
+          <div class="pricing-plan">Pro</div>
+          <div class="pricing-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount" data-monthly="79" data-annual="55">79</span>
+            <span class="price-period">/mo</span>
+          </div>
+          <p class="pricing-desc">For growing teams that need power, speed, and collaboration.</p>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> 500,000 AI tokens / mo</li>
+            <li><span class="check">✓</span> Unlimited pipelines</li>
+            <li><span class="check">✓</span> Advanced analytics</li>
+            <li><span class="check">✓</span> 200+ integrations</li>
+            <li><span class="check">✓</span> Priority support</li>
+            <li><span class="check">✓</span> Custom models</li>
+            <li><span class="check">✓</span> Team collaboration</li>
+          </ul>
+          <a href="#contact" class="btn-primary btn-full">Start Free Trial</a>
+          <div class="pricing-glow"></div>
+        </div>
+
+        <div class="pricing-card scroll-reveal scroll-reveal-delay-2">
+          <div class="pricing-plan">Enterprise</div>
+          <div class="pricing-price">
+            <span class="price-amount enterprise-price">Custom</span>
+          </div>
+          <p class="pricing-desc">Tailored solutions for large organizations with advanced security needs.</p>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Unlimited tokens</li>
+            <li><span class="check">✓</span> Private deployment</li>
+            <li><span class="check">✓</span> Custom AI fine-tuning</li>
+            <li><span class="check">✓</span> SSO / SAML</li>
+            <li><span class="check">✓</span> Dedicated SLA</li>
+            <li><span class="check">✓</span> 24/7 phone support</li>
+            <li><span class="check">✓</span> Compliance reports</li>
+          </ul>
+          <a href="#contact" class="btn-ghost btn-full">Contact Sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       FAQ
+  ══════════════════════════════ -->
+  <section class="faq" id="faq">
+    <div class="container faq-container">
+      <div class="section-header">
+        <div class="section-tag scroll-reveal">FAQ</div>
+        <h2 class="section-title scroll-reveal">Everything you<br/>need to <span class="gradient-text">know</span></h2>
+      </div>
+
+      <div class="faq-list">
+
+        <div class="faq-item scroll-reveal">
+          <button class="faq-question">
+            <span>What is NexaAI and who is it for?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>NexaAI is an AI productivity platform built for modern teams — startups, SaaS companies, agencies, and enterprise orgs. If your team creates content, manages data, or ships products, NexaAI will make you faster and smarter.</p>
+          </div>
+        </div>
+
+        <div class="faq-item scroll-reveal scroll-reveal-delay-1">
+          <button class="faq-question">
+            <span>Do I need technical skills to use NexaAI?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Not at all. NexaAI is designed for everyone — from first-time AI users to engineers who want to build custom pipelines. The no-code pipeline builder lets non-technical users create powerful workflows visually.</p>
+          </div>
+        </div>
+
+        <div class="faq-item scroll-reveal scroll-reveal-delay-2">
+          <button class="faq-question">
+            <span>How does the 14-day free trial work?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sign up with your email — no credit card required. You get full Pro access for 14 days. After your trial, choose a plan or continue on our free tier with limited tokens. We'll remind you 3 days before it ends.</p>
+          </div>
+        </div>
+
+        <div class="faq-item scroll-reveal">
+          <button class="faq-question">
+            <span>Is my data safe? Does NexaAI train on my data?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Your data is encrypted at rest and in transit. We never use your data to train our models. Enterprise customers can opt for private deployment with data residency in their preferred region. We are SOC2 Type II certified.</p>
+          </div>
+        </div>
+
+        <div class="faq-item scroll-reveal scroll-reveal-delay-1">
+          <button class="faq-question">
+            <span>Can I switch plans at any time?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, upgrade or downgrade anytime from your account dashboard. Upgrades are instant. Downgrades take effect at your next billing cycle. You'll never lose your data when switching plans.</p>
+          </div>
+        </div>
+
+        <div class="faq-item scroll-reveal scroll-reveal-delay-2">
+          <button class="faq-question">
+            <span>What integrations are supported?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Pro and Enterprise plans include 200+ integrations: Slack, Notion, Jira, GitHub, Salesforce, HubSpot, Zapier, Google Workspace, and more. We add new integrations weekly based on customer requests.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       CONTACT / CTA
+  ══════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="contact-bg-glow"></div>
+    <div class="container">
+      <div class="contact-card scroll-reveal">
+        <div class="contact-inner">
+          <div class="contact-text">
+            <div class="section-tag">Get in Touch</div>
+            <h2 class="contact-title">Ready to build<br/>something <span class="gradient-text">remarkable?</span></h2>
+            <p>Join 12,000+ teams using NexaAI to move faster, think bigger, and ship better products. Start your free trial today — no card needed.</p>
+            <div class="contact-socials">
+              <a href="#" class="social-link">Twitter</a>
+              <a href="#" class="social-link">LinkedIn</a>
+              <a href="#" class="social-link">GitHub</a>
+            </div>
+          </div>
+          <form class="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Alex Johnson" required />
+              </div>
+              <div class="form-group">
+                <label>Work Email</label>
+                <input type="email" placeholder="alex@company.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Company / Role</label>
+              <input type="text" placeholder="Acme Inc · Head of Product" />
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="Tell us about your use case..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full btn-large">
+              Send Message
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">
+              <svg width="24" height="24" viewBox="0 0 28 28" fill="none"><polygon points="14,2 26,8 26,20 14,26 2,20 2,8" stroke="url(#flg)" stroke-width="1.5" fill="none"/><circle cx="14" cy="14" r="4" fill="url(#flg2)"/><defs><linearGradient id="flg" x1="2" y1="2" x2="26" y2="26" gradientUnits="userSpaceOnUse"><stop stop-color="#00f5c4"/><stop offset="1" stop-color="#7b5ea7"/></linearGradient><linearGradient id="flg2" x1="10" y1="10" x2="18" y2="18" gradientUnits="userSpaceOnUse"><stop stop-color="#00f5c4"/><stop offset="1" stop-color="#7b5ea7"/></linearGradient></defs></svg>
+            </span>
+            NexaAI
+          </a>
+          <p>Intelligence for teams that ship.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Product</h4>
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Changelog</a>
+            <a href="#">Roadmap</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+            <a href="#">Press</a>
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Security</a>
+            <a href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 NexaAI Inc. All rights reserved.</p>
+        <p>Made with precision and a lot of caffeine.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast">Message sent! We'll get back to you soon.</div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
